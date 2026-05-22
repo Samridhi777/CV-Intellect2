@@ -1,0 +1,82 @@
+[
+    {
+        "title": "Data Scientist",
+        "skills": ["Python", "Machine Learning", "Data Analysis", "TensorFlow", "SQL", "Statistics", "Deep Learning", "Keras", "Pandas", "Scikit-learn", "R", "Big Data", "Natural Language Processing", "Data Visualization"]
+    },
+    {
+        "title": "Frontend Developer",
+        "skills": ["JavaScript", "React", "HTML", "CSS", "TypeScript", "Redux", "Vue.js", "SASS", "Bootstrap", "Webpack", "jQuery", "GraphQL", "Responsive Design", "UI/UX Design"]
+    },
+    {
+        "title": "Backend Developer",
+        "skills": ["Node.js", "Express", "MongoDB", "REST APIs", "GraphQL", "Docker", "SQL", "Redis", "PostgreSQL", "Microservices", "AWS", "Firebase", "JUnit", "Kubernetes"]
+    },
+    {
+        "title": "Full Stack Developer",
+        "skills": ["JavaScript", "React", "Node.js", "Express", "MongoDB", "CSS", "Redux", "HTML", "MySQL", "TypeScript", "Docker", "API Design", "Git", "Agile"]
+    },
+    {
+        "title": "Mobile Developer",
+        "skills": ["Flutter", "Dart", "React Native", "JavaScript", "Xcode", "Swift", "Kotlin", "Android Studio", "iOS Development", "Firebase", "Objective-C", "Jest", "Mobile UI/UX", "APIs"]
+    },
+    {
+        "title": "DevOps Engineer",
+        "skills": ["Docker", "Kubernetes", "AWS", "CI/CD", "Terraform", "Linux", "Ansible", "Jenkins", "Git", "Azure", "GitLab", "Prometheus", "Nagios", "Nginx"]
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "skills": ["Python", "TensorFlow", "PyTorch", "Machine Learning", "Deep Learning", "Keras", "Scikit-learn", "NLTK", "Pandas", "SQL", "Matplotlib", "Data Science", "Reinforcement Learning", "Data Preprocessing"]
+    },
+    {
+        "title": "UX/UI Designer",
+        "skills": ["Figma", "Adobe XD", "Sketch", "Wireframing", "Prototyping", "User Research", "User Testing", "Responsive Design", "Information Architecture", "Interaction Design", "CSS", "HTML", "User-Centered Design"]
+    },
+    {
+        "title": "Cloud Architect",
+        "skills": ["AWS", "Azure", "GCP", "Terraform", "Kubernetes", "Microservices", "Docker", "Cloud Migration", "CI/CD", "Networking", "Security", "Linux", "DevOps", "Virtualization"]
+    },
+    {
+        "title": "Data Engineer",
+        "skills": ["SQL", "ETL", "Apache Spark", "Hadoop", "Data Pipelines", "Python", "Big Data", "AWS", "Apache Kafka", "NoSQL", "Cloud Computing", "Data Warehousing", "Data Modeling", "Airflow"]
+    },
+    {
+        "title": "Cybersecurity Engineer",
+        "skills": ["Network Security", "Penetration Testing", "Firewalls", "Cyber Threats", "SIEM", "Cryptography", "AWS Security", "Kali Linux", "Ethical Hacking", "Intrusion Detection Systems", "TCP/IP", "ISO 27001", "SOC"]
+    },
+    {
+        "title": "Software Engineer",
+        "skills": ["C++", "Java", "Python", "Algorithms", "Data Structures", "Git", "Object-Oriented Programming", "Agile", "REST APIs", "SQL", "JavaScript", "Linux", "Docker", "Jenkins"]
+    },
+    {
+        "title": "Digital Marketing Specialist",
+        "skills": ["SEO", "Google Analytics", "Social Media Marketing", "Content Marketing", "PPC", "Facebook Ads", "Google Ads", "Email Marketing", "Marketing Automation", "Google Tag Manager", "Copywriting", "Analytics", "SEM", "Affiliate Marketing"]
+    },
+    {
+        "title": "Product Manager",
+        "skills": ["Agile", "Scrum", "Project Management", "Business Analysis", "Product Strategy", "User Research", "Roadmap Planning", "Wireframing", "A/B Testing", "Team Leadership", "Market Research", "UI/UX Design", "Stakeholder Management"]
+    },
+    {
+        "title": "Salesforce Developer",
+        "skills": ["Salesforce", "Apex", "Lightning", "Visualforce", "SOQL", "Sales Cloud", "Service Cloud", "Salesforce APIs", "JavaScript", "JQuery", "Heroku", "CI/CD", "Automation", "Integration"]
+    },
+    {
+        "title": "Quality Assurance Engineer",
+        "skills": ["Manual Testing", "Automated Testing", "Selenium", "Jenkins", "TestNG", "Python", "JUnit", "Load Testing", "Regression Testing", "Agile", "SQL", "Bug Tracking", "CI/CD", "API Testing"]
+    },
+    {
+        "title": "Game Developer",
+        "skills": ["Unity", "C#", "Unreal Engine", "3D Modeling", "Game Design", "JavaScript", "Python", "Game Physics", "VR/AR", "Multiplayer", "C++", "AI for Games", "Game Engine"]
+    },
+    {
+        "title": "Business Analyst",
+        "skills": ["Data Analysis", "Business Process Modeling", "SQL", "Requirements Gathering", "Project Management", "Agile", "Product Design", "Stakeholder Management", "Change Management", "Wireframing", "Jira", "User Stories", "Market Analysis"]
+    },
+    {
+        "title": "Network Engineer",
+        "skills": ["Networking", "Cisco", "Firewalls", "TCP/IP", "VPN", "Routing", "Switching", "LAN/WAN", "Network Security", "Network Protocols", "BGP", "IPsec", "Wireshark", "QoS"]
+    },
+    {
+        "title": "Blockchain Developer",
+        "skills": ["Blockchain", "Ethereum", "Solidity", "Cryptocurrency", "Smart Contracts", "Web3", "DApps", "Decentralized Applications", "Bitcoin", "IPFS", "Cryptography", "Security", "Tokenization"]
+    }
+]

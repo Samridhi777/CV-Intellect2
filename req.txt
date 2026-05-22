@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+pillow
+python-docx
+PyPDF2
+spacy
+scikit-learn
